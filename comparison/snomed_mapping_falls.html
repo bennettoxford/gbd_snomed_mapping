@@ -1,0 +1,2760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<style>body{background-color:white;}</style>
+
+  <title>Falls</title>
+  <style>
+      body {
+        font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+        margin: 2em;
+        color: #333;
+      }
+      h1, h2 {
+        font-weight: 600;
+      }
+      table {
+        border-collapse: collapse;
+        width: 70%;
+        margin-bottom: 2em;
+      }
+      th, td {
+        border: 1px solid #ddd;
+        padding: 8px;
+      }
+      th {
+        background-color: #f9f9f9;
+      }
+    </style>
+</head>
+<html>
+  <body>
+    <h1>Falls</h1>
+    <div><p>ICD-10 mapping misses 2 most important codes - ‘Falls’ and ‘Recurrent falls’.
+ICD-10 mapping and refset misses ‘Elderly fall’
+Refset mainly seems focused on medical rather than accidental falls.</p>
+</div>
+    <h2>ICD-10 Mapped Only - coverage = 0.1 %</h2>
+    <table style='width:70%'>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> snomed </th>
+   <th style="text-align:left;"> term </th>
+   <th style="text-align:left;"> icd10 </th>
+   <th style="text-align:left;"> active </th>
+   <th style="text-align:left;"> edition </th>
+   <th style="text-align:right;"> code_count </th>
+   <th style="text-align:right;"> usage_percent </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> 217097004 </td>
+   <td style="text-align:left;"> Fall on or from ladders or scaffolding </td>
+   <td style="text-align:left;"> W12 </td>
+   <td style="text-align:left;"> ✖️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 1900 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 219346009 </td>
+   <td style="text-align:left;"> Injury of unknown intent due to fall from height </td>
+   <td style="text-align:left;"> W17 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 1260 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 398117008 </td>
+   <td style="text-align:left;"> Falling injury (finding) </td>
+   <td style="text-align:left;"> W19 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 700 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 414188008 </td>
+   <td style="text-align:left;"> Fall down stairs (finding) </td>
+   <td style="text-align:left;"> W10 </td>
+   <td style="text-align:left;"> ✖️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 630 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 215319007 </td>
+   <td style="text-align:left;"> Ridden animal stumbled and fell </td>
+   <td style="text-align:left;"> W19 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 200 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217115005 </td>
+   <td style="text-align:left;"> Accident caused by diving or jumping into water </td>
+   <td style="text-align:left;"> W16 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 200 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 85151000119101 </td>
+   <td style="text-align:left;"> Accident due to mechanical fall without injury </td>
+   <td style="text-align:left;"> W19 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 190 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 288296009 </td>
+   <td style="text-align:left;"> Fall - collision/push/shove </td>
+   <td style="text-align:left;"> W03 </td>
+   <td style="text-align:left;"> ✖️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 160 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 219349002 </td>
+   <td style="text-align:left;"> Injury undetermined whether accidentally or purposely inflicted, fall from natural site </td>
+   <td style="text-align:left;"> W17 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 150 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 219347000 </td>
+   <td style="text-align:left;"> Injury undetermined whether accidentally or purposely inflicted, fall from residential premises </td>
+   <td style="text-align:left;"> W13 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 140 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242721000 </td>
+   <td style="text-align:left;"> Accidental fall involving machinery </td>
+   <td style="text-align:left;"> W19 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 120 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242977006 </td>
+   <td style="text-align:left;"> Injury of unknown intent due to fall from high man-made structure </td>
+   <td style="text-align:left;"> W13 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 110 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217118007 </td>
+   <td style="text-align:left;"> Hit wall of swimming pool </td>
+   <td style="text-align:left;"> W16 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 100 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217116006 </td>
+   <td style="text-align:left;"> Hit against bottom when diving into shallow water </td>
+   <td style="text-align:left;"> W16 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 80 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217120005 </td>
+   <td style="text-align:left;"> Accident caused by hitting water surface </td>
+   <td style="text-align:left;"> W16 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 70 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 414189000 </td>
+   <td style="text-align:left;"> Fall down steps (finding) </td>
+   <td style="text-align:left;"> W10 </td>
+   <td style="text-align:left;"> ✖️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 60 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217117002 </td>
+   <td style="text-align:left;"> Hit against bottom when jumping into shallow water </td>
+   <td style="text-align:left;"> W16 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 40 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242978001 </td>
+   <td style="text-align:left;"> Injury of unknown intent due to fall from high building </td>
+   <td style="text-align:left;"> W13 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 30 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242980007 </td>
+   <td style="text-align:left;"> Injury of unknown intent due to fall from bridge </td>
+   <td style="text-align:left;"> W13 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 30 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242981006 </td>
+   <td style="text-align:left;"> Injury of unknown intent due to fall from high natural feature </td>
+   <td style="text-align:left;"> W17 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 30 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217119004 </td>
+   <td style="text-align:left;"> Hit board of swimming pool </td>
+   <td style="text-align:left;"> W16 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242982004 </td>
+   <td style="text-align:left;"> Injury of unknown intent due to fall off cliff </td>
+   <td style="text-align:left;"> W15 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 49905000 </td>
+   <td style="text-align:left;"> Fall down embankment </td>
+   <td style="text-align:left;"> W17 </td>
+   <td style="text-align:left;"> ✖️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 32121000119107 </td>
+   <td style="text-align:left;"> Fracture of bone due to accidental fall </td>
+   <td style="text-align:left;"> W19 </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+</tbody>
+</table>
+    <h2>SNOMED CT Created Only - coverage = 7.5 %</h2>
+    <table style='width:70%'>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> snomed </th>
+   <th style="text-align:left;"> term </th>
+   <th style="text-align:left;"> active </th>
+   <th style="text-align:left;"> edition </th>
+   <th style="text-align:right;"> code_count </th>
+   <th style="text-align:right;"> usage_percent </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> 298344006 </td>
+   <td style="text-align:left;"> Elderly fall </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 693600 </td>
+   <td style="text-align:right;"> 6.2 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 298347004 </td>
+   <td style="text-align:left;"> Falls infrequently </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 63470 </td>
+   <td style="text-align:right;"> 0.6 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 298343000 </td>
+   <td style="text-align:left;"> Finding related to falls </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 54290 </td>
+   <td style="text-align:right;"> 0.5 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 61683000 </td>
+   <td style="text-align:left;"> Drop attack </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 12810 </td>
+   <td style="text-align:right;"> 0.1 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 249995008 </td>
+   <td style="text-align:left;"> Legs give way - falling </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 8690 </td>
+   <td style="text-align:right;"> 0.1 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 298346008 </td>
+   <td style="text-align:left;"> Finding of frequency of falls </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 3780 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217142006 </td>
+   <td style="text-align:left;"> Fall from chair or bed </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 1670 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 249997000 </td>
+   <td style="text-align:left;"> Falls like log </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 220 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 214436006 </td>
+   <td style="text-align:left;"> Noncollision motor vehicle traffic accident involving fall down stairs of motor bus while boarding or alighting </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 160 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242182003 </td>
+   <td style="text-align:left;"> Fall on board vessel without accident to vessel </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 150 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 213911003 </td>
+   <td style="text-align:left;"> Fall in, on, or from train </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 130 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 215633002 </td>
+   <td style="text-align:left;"> Fall on stairs or ladders in water transport </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 130 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217303001 </td>
+   <td style="text-align:left;"> Jump from burning house </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 120 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 249994007 </td>
+   <td style="text-align:left;"> Crumples to floor </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 110 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242126003 </td>
+   <td style="text-align:left;"> Fall from heavy goods vehicle </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 100 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242423003 </td>
+   <td style="text-align:left;"> Fall into canal </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 100 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216107001 </td>
+   <td style="text-align:left;"> Fall in, on, or from aircraft </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 80 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 417915009 </td>
+   <td style="text-align:left;"> Jump from burning structure </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 80 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 214438007 </td>
+   <td style="text-align:left;"> Noncollision motor vehicle traffic accident involving fall down stairs of motor bus while boarding or alighting, passenger of motor vehicle injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 70 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 240871000000104 </td>
+   <td style="text-align:left;"> Fall through height of less than one metre </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🇬🇧 </td>
+   <td style="text-align:right;"> 70 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 213922004 </td>
+   <td style="text-align:left;"> Fall on train, pedal cyclist injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 60 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 213927005 </td>
+   <td style="text-align:left;"> Fall from train, passenger injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 60 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 215644005 </td>
+   <td style="text-align:left;"> Fall on ladder in water transport </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 60 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216154002 </td>
+   <td style="text-align:left;"> Fall from aircraft </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 60 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216162005 </td>
+   <td style="text-align:left;"> Fall from aircraft, not due to an accident to aircraft, parachutist injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 60 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217297008 </td>
+   <td style="text-align:left;"> Jump from burning private dwelling </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 60 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242122001 </td>
+   <td style="text-align:left;"> Fall on moving public service vehicle </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 60 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242403004 </td>
+   <td style="text-align:left;"> Fall on same level due to deliberate assault by another person </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 60 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 404912005 </td>
+   <td style="text-align:left;"> Unexplained falls </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 60 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 240901000000104 </td>
+   <td style="text-align:left;"> Simple fall </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🇬🇧 </td>
+   <td style="text-align:right;"> 50 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217298003 </td>
+   <td style="text-align:left;"> Jump from burning apartment </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 40 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 214441003 </td>
+   <td style="text-align:left;"> Noncollision motor vehicle traffic accident involving fall down stairs of motor bus while boarding or alighting, occupant of tram injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 30 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216128005 </td>
+   <td style="text-align:left;"> Accident in alighting from aircraft, parachutist injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 30 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 213914006 </td>
+   <td style="text-align:left;"> Fall in train, passenger injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 213918009 </td>
+   <td style="text-align:left;"> Fall on train, railway employee injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 213919001 </td>
+   <td style="text-align:left;"> Fall on train, passenger injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 213926001 </td>
+   <td style="text-align:left;"> Fall from train, railway employee injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 214444006 </td>
+   <td style="text-align:left;"> Noncollision motor vehicle traffic accident involving fall down stairs of motor bus while boarding or alighting, pedestrian injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216108006 </td>
+   <td style="text-align:left;"> Accident boarding aircraft </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216116002 </td>
+   <td style="text-align:left;"> Accident boarding aircraft - parachutist injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216119009 </td>
+   <td style="text-align:left;"> Accident in alighting from aircraft </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216122006 </td>
+   <td style="text-align:left;"> Accident in alighting from aircraft, occupant of military aircraft injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216140005 </td>
+   <td style="text-align:left;"> Fall in aircraft, not due to an accident to aircraft, parachutist injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217301004 </td>
+   <td style="text-align:left;"> Jump from burning travel trailer </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217456003 </td>
+   <td style="text-align:left;"> Jump from burning barn </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242123006 </td>
+   <td style="text-align:left;"> Fall while boarding or alighting from public service vehicle </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 429636000 </td>
+   <td style="text-align:left;"> Fall into water </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 213913000 </td>
+   <td style="text-align:left;"> Fall in train, railway employee injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 215650000 </td>
+   <td style="text-align:left;"> Fall-ladder water transport - swimmer injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216134003 </td>
+   <td style="text-align:left;"> Fall in aircraft, not due to an accident to aircraft, occupant of military aircraft injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216156000 </td>
+   <td style="text-align:left;"> Fall from aircraft, not due to an accident to aircraft, occupant of military aircraft injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216161003 </td>
+   <td style="text-align:left;"> Fall from aircraft, not due to an accident to aircraft, occupant of unpowered aircraft, except parachutist, injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217304007 </td>
+   <td style="text-align:left;"> Jump from burning lodging house </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217457007 </td>
+   <td style="text-align:left;"> Jump from burning church </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242125004 </td>
+   <td style="text-align:left;"> Fall while boarding or alighting from goods vehicle </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242184002 </td>
+   <td style="text-align:left;"> Fall into hold on board vessel </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242228005 </td>
+   <td style="text-align:left;"> Fall from aircraft in flight </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 1144480005 </td>
+   <td style="text-align:left;"> Reduction in number of falls </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 1345137003 </td>
+   <td style="text-align:left;"> Fall on same level due to deliberate assault by push </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 213920007 </td>
+   <td style="text-align:left;"> Fall on train, pedestrian injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 214437002 </td>
+   <td style="text-align:left;"> Noncollision motor vehicle traffic accident involving fall down stairs of motor bus while boarding or alighting, driver of motor vehicle injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 214439004 </td>
+   <td style="text-align:left;"> Noncollision motor vehicle traffic accident involving fall down stairs of motor bus while boarding or alighting, motor cyclist injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 214442005 </td>
+   <td style="text-align:left;"> Noncollision motor vehicle traffic accident involving fall down stairs of motor bus while boarding or alighting, rider of animal or occupant of animal-drawn vehicle injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 214443000 </td>
+   <td style="text-align:left;"> Noncollision motor vehicle traffic accident involving fall down stairs of motor bus while boarding or alighting, pedal cyclist injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 215635009 </td>
+   <td style="text-align:left;"> Fall on stairs in water transport, occupant of small unpowered boat injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 215636005 </td>
+   <td style="text-align:left;"> Fall on stairs in water transport, occupant of small powered boat injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 215640001 </td>
+   <td style="text-align:left;"> Fall-stairs water transport - swimmer injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 215641002 </td>
+   <td style="text-align:left;"> Fall on stairs in water transport, docker or stevedore injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 215645006 </td>
+   <td style="text-align:left;"> Fall on ladder in water transport, occupant of small unpowered boat injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 215646007 </td>
+   <td style="text-align:left;"> Fall on ladder in water transport, occupant of small powered boat injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 215651001 </td>
+   <td style="text-align:left;"> Fall on ladder in water transport, docker or stevedore injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216110008 </td>
+   <td style="text-align:left;"> Accident in boarding aircraft, occupant of military aircraft injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216111007 </td>
+   <td style="text-align:left;"> Accident in boarding aircraft, member of crew of commercial aircraft in surface to surface transport injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216113005 </td>
+   <td style="text-align:left;"> Accident in boarding aircraft, occupant of commercial aircraft in surface to air transport injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216115003 </td>
+   <td style="text-align:left;"> Accident in boarding aircraft, occupant of unpowered aircraft, except parachutist, injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216117006 </td>
+   <td style="text-align:left;"> Accident in boarding aircraft, member of ground crew or airline employee injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216123001 </td>
+   <td style="text-align:left;"> Accident in alighting from aircraft, member of crew of commercial aircraft in surface to surface transport injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216125008 </td>
+   <td style="text-align:left;"> Accident in alighting from aircraft, occupant of commercial aircraft in surface to air transport injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216127000 </td>
+   <td style="text-align:left;"> Accident in alighting from aircraft, occupant of unpowered aircraft, except parachutist, injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216129002 </td>
+   <td style="text-align:left;"> Accident in alighting from aircraft, member of ground crew or airline employee injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216135002 </td>
+   <td style="text-align:left;"> Fall in aircraft, not due to an accident to aircraft, member of crew of commercial aircraft in surface to surface transport injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216137005 </td>
+   <td style="text-align:left;"> Fall in aircraft, not due to an accident to aircraft, occupant of commercial aircraft in surface to air transport injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216141009 </td>
+   <td style="text-align:left;"> Fall in aircraft, not due to an accident to aircraft, member of ground crew or airline employee injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216157009 </td>
+   <td style="text-align:left;"> Fall from aircraft, not due to an accident to aircraft, member of crew of commercial aircraft in surface to surface transport injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216159007 </td>
+   <td style="text-align:left;"> Fall from aircraft, not due to an accident to aircraft, occupant of commercial aircraft in surface to air transport injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216163000 </td>
+   <td style="text-align:left;"> Fall from aircraft, not due to an accident to aircraft, member of ground crew or airline employee injured </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217299006 </td>
+   <td style="text-align:left;"> Jump from burning boarding house </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217300003 </td>
+   <td style="text-align:left;"> Jump from burning camping place </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217302006 </td>
+   <td style="text-align:left;"> Jump from burning farmhouse </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217305008 </td>
+   <td style="text-align:left;"> Jump from burning mobile home </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217306009 </td>
+   <td style="text-align:left;"> Jump from burning private garage </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217307000 </td>
+   <td style="text-align:left;"> Jump from burning rooming house </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217308005 </td>
+   <td style="text-align:left;"> Jump from burning tenement </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217458002 </td>
+   <td style="text-align:left;"> Jump from burning convalescent home </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217460000 </td>
+   <td style="text-align:left;"> Jump from burning dormitory of educational institution </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217461001 </td>
+   <td style="text-align:left;"> Jump from burning factory </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217462008 </td>
+   <td style="text-align:left;"> Jump from burning farm outbuilding </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217463003 </td>
+   <td style="text-align:left;"> Jump from burning hospital </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217464009 </td>
+   <td style="text-align:left;"> Jump from burning hotel </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217465005 </td>
+   <td style="text-align:left;"> Jump from burning school </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217466006 </td>
+   <td style="text-align:left;"> Jump from burning store </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217467002 </td>
+   <td style="text-align:left;"> Jump from burning theater </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 240861000000106 </td>
+   <td style="text-align:left;"> Fall through height of between one and two metres </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🇬🇧 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 240881000000102 </td>
+   <td style="text-align:left;"> Fall through height of more than five metres </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🇬🇧 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 240891000000100 </td>
+   <td style="text-align:left;"> Fall through height of more than two and less than five metres </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🇬🇧 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242078003 </td>
+   <td style="text-align:left;"> Fall from railway vehicle in motion </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242183008 </td>
+   <td style="text-align:left;"> Fall from rigging on board vessel </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242227000 </td>
+   <td style="text-align:left;"> Fall from aircraft on ground </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 418111002 </td>
+   <td style="text-align:left;"> Fall on watercraft due to accident involving craft </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 715157007 </td>
+   <td style="text-align:left;"> Accidental fall due to being struck by panicked crowd </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 84026000 </td>
+   <td style="text-align:left;"> Fall from moving vehicle </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+</tbody>
+</table>
+    <h2>Refset Only - coverage = 0 %</h2>
+    <table style='width:70%'>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> snomed </th>
+   <th style="text-align:left;"> term </th>
+   <th style="text-align:left;"> active </th>
+   <th style="text-align:left;"> edition </th>
+   <th style="text-align:right;"> code_count </th>
+   <th style="text-align:right;"> usage_percent </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> 242111000 </td>
+   <td style="text-align:left;"> Fall from car in street while boarding or alighting </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 150 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242112007 </td>
+   <td style="text-align:left;"> Fall from car while boarding or alighting due to tripping on seat belt </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:right;"> 40 </td>
+   <td style="text-align:right;"> 0 </td>
+  </tr>
+</tbody>
+</table>
+    <h2>In Two Sources</h2>
+    <table style='width:70%'>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> snomed </th>
+   <th style="text-align:left;"> term </th>
+   <th style="text-align:left;"> active </th>
+   <th style="text-align:left;"> edition </th>
+   <th style="text-align:left;"> in_mapped_i </th>
+   <th style="text-align:left;"> in_created_i </th>
+   <th style="text-align:left;"> in_refset_i </th>
+   <th style="text-align:right;"> code_count </th>
+   <th style="text-align:right;"> usage_percent </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> 161898004 </td>
+   <td style="text-align:left;"> Falls </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 2395460 </td>
+   <td style="text-align:right;"> 21.3 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 279992002 </td>
+   <td style="text-align:left;"> Recurrent falls </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 676240 </td>
+   <td style="text-align:right;"> 6.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217154006 </td>
+   <td style="text-align:left;"> Fall on same level from slipping, tripping or stumbling </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 67310 </td>
+   <td style="text-align:right;"> 0.6 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 86591008 </td>
+   <td style="text-align:left;"> Fall from ladder </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 26860 </td>
+   <td style="text-align:right;"> 0.2 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 408561005 </td>
+   <td style="text-align:left;"> Falls caused by medication </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 13710 </td>
+   <td style="text-align:right;"> 0.1 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242408008 </td>
+   <td style="text-align:left;"> Fall from one level to another </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 13680 </td>
+   <td style="text-align:right;"> 0.1 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242413007 </td>
+   <td style="text-align:left;"> Fall from furniture </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 6800 </td>
+   <td style="text-align:right;"> 0.1 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 82947003 </td>
+   <td style="text-align:left;"> Fall from tree </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 3330 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 90639005 </td>
+   <td style="text-align:left;"> Fall from window </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 3320 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 429482004 </td>
+   <td style="text-align:left;"> Fall from high place (event) </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 3320 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 14047009 </td>
+   <td style="text-align:left;"> Fall from building </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 2420 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 41411008 </td>
+   <td style="text-align:left;"> Fall from playground equipment </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 2210 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 2617007 </td>
+   <td style="text-align:left;"> Fall from scaffold </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 1720 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 75941004 </td>
+   <td style="text-align:left;"> Tripping </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 1250 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217110000 </td>
+   <td style="text-align:left;"> Fall from wall </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 1060 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242410005 </td>
+   <td style="text-align:left;"> Fall from roof </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 870 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217112008 </td>
+   <td style="text-align:left;"> Fall through roof </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 770 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 54670004 </td>
+   <td style="text-align:left;"> Slipping </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 580 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 67223001 </td>
+   <td style="text-align:left;"> Fall on escalator </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 580 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217124001 </td>
+   <td style="text-align:left;"> Fall into manhole </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 570 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242397005 </td>
+   <td style="text-align:left;"> Fall due to roller skates or skateboard </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 560 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217103006 </td>
+   <td style="text-align:left;"> Fall from balcony </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 540 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 4521008 </td>
+   <td style="text-align:left;"> Fall from cliff </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 410 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 57741007 </td>
+   <td style="text-align:left;"> Fall from bridge </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 390 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217162003 </td>
+   <td style="text-align:left;"> Fall from tackle in sport </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 330 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 56307009 </td>
+   <td style="text-align:left;"> Fall from table </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 260 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217121009 </td>
+   <td style="text-align:left;"> Accident caused by fall into swimming pool </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 160 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217161005 </td>
+   <td style="text-align:left;"> Fall on same level from sports contact </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 160 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 68274007 </td>
+   <td style="text-align:left;"> Fall into hole </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 150 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242388006 </td>
+   <td style="text-align:left;"> Fall on ice wearing ice-skates </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 120 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 213925002 </td>
+   <td style="text-align:left;"> Fall from train </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 120 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242109009 </td>
+   <td style="text-align:left;"> Fall down stairs of motor bus while boarding or alighting </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 120 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217147000 </td>
+   <td style="text-align:left;"> Fall from embankment </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 110 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217148005 </td>
+   <td style="text-align:left;"> Fall from haystack </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 110 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217132009 </td>
+   <td style="text-align:left;"> Fall into pit </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 90 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 439570003 </td>
+   <td style="text-align:left;"> Fall in nursing home (event) </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 90 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242120009 </td>
+   <td style="text-align:left;"> Fall on public service vehicle </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 90 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 60594001 </td>
+   <td style="text-align:left;"> Fall while being carried </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 80 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242412002 </td>
+   <td style="text-align:left;"> Fall from mountain </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 80 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242415000 </td>
+   <td style="text-align:left;"> Fall from hospital trolley </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 80 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 213912005 </td>
+   <td style="text-align:left;"> Fall in train </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 80 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 215634008 </td>
+   <td style="text-align:left;"> Fall on stairs in water transport </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 80 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217123007 </td>
+   <td style="text-align:left;"> Fall into well </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 70 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217134005 </td>
+   <td style="text-align:left;"> Fall into shaft </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 70 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 213917004 </td>
+   <td style="text-align:left;"> Fall on train </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 70 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 44188002 </td>
+   <td style="text-align:left;"> Fall in shower </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 60 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242411009 </td>
+   <td style="text-align:left;"> Fall from geological formation </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 60 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242428007 </td>
+   <td style="text-align:left;"> Fall into pot-hole or cavern </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 60 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 404911003 </td>
+   <td style="text-align:left;"> Unexplained recurrent falls </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 50 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 13278006 </td>
+   <td style="text-align:left;"> Fall from swing </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 40 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 90619006 </td>
+   <td style="text-align:left;"> Fall in bathtub </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 40 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217109005 </td>
+   <td style="text-align:left;"> Fall from viaduct </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 40 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217133004 </td>
+   <td style="text-align:left;"> Fall into quarry </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 40 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217135006 </td>
+   <td style="text-align:left;"> Fall into tank </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 40 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 75354000 </td>
+   <td style="text-align:left;"> Fall on ice </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 30 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242421001 </td>
+   <td style="text-align:left;"> Fall into storm drain </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 30 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 82612009 </td>
+   <td style="text-align:left;"> Stumbling </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242121008 </td>
+   <td style="text-align:left;"> Fall on stationary public service vehicle </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242422008 </td>
+   <td style="text-align:left;"> Fall into septic tank </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 427849003 </td>
+   <td style="text-align:left;"> Fall on hard surface (event) </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 429621003 </td>
+   <td style="text-align:left;"> Fall on concrete (event) </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 216131006 </td>
+   <td style="text-align:left;"> Fall while on board aircraft </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 13711007 </td>
+   <td style="text-align:left;"> Fall from slide </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 48015001 </td>
+   <td style="text-align:left;"> Fall through window </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 68062003 </td>
+   <td style="text-align:left;"> Fall at construction site </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217106003 </td>
+   <td style="text-align:left;"> Fall from flagpole </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217107007 </td>
+   <td style="text-align:left;"> Fall from tower </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217108002 </td>
+   <td style="text-align:left;"> Fall from turret </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242409000 </td>
+   <td style="text-align:left;"> Fall from chimney </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242424009 </td>
+   <td style="text-align:left;"> Fall into shaft of operational mine </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242425005 </td>
+   <td style="text-align:left;"> Fall into shaft of disused mine </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242426006 </td>
+   <td style="text-align:left;"> Fall into natural surface opening </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242427002 </td>
+   <td style="text-align:left;"> Fall into swallow hole </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 715158002 </td>
+   <td style="text-align:left;"> Accidental fall from skis (event) </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242185001 </td>
+   <td style="text-align:left;"> Fall on wet deck on board vessel </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 13935005 </td>
+   <td style="text-align:left;"> Fall down elevator shaft </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 39109007 </td>
+   <td style="text-align:left;"> Fall involving sports equipment </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 56962005 </td>
+   <td style="text-align:left;"> Fall on snow </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 72738009 </td>
+   <td style="text-align:left;"> Fall from carousel </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 74541001 </td>
+   <td style="text-align:left;"> Fall from bench </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 78331008 </td>
+   <td style="text-align:left;"> Fall from gymnastic bars </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 78361000 </td>
+   <td style="text-align:left;"> Engaged in falling </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242420000 </td>
+   <td style="text-align:left;"> Fall into sewer </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 429012000 </td>
+   <td style="text-align:left;"> Fall on soft surface (event) </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 713397003 </td>
+   <td style="text-align:left;"> Fall from operating room table (event) </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 16205381000119104 </td>
+   <td style="text-align:left;"> Accidental fall from roller skate </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 16205501000119103 </td>
+   <td style="text-align:left;"> Accidental fall from skateboard (event) </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 16205741000119105 </td>
+   <td style="text-align:left;"> Accidental fall from snowboard (event) </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242079006 </td>
+   <td style="text-align:left;"> Fall from stationary railway vehicle </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ❌ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> NA </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+</tbody>
+</table>
+    <h2>In All Three Sources</h2>
+    <table style='width:70%'>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> snomed </th>
+   <th style="text-align:left;"> term </th>
+   <th style="text-align:left;"> active </th>
+   <th style="text-align:left;"> edition </th>
+   <th style="text-align:left;"> in_mapped_i </th>
+   <th style="text-align:left;"> in_created_i </th>
+   <th style="text-align:left;"> in_refset_i </th>
+   <th style="text-align:right;"> code_count </th>
+   <th style="text-align:right;"> usage_percent </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> 217082002 </td>
+   <td style="text-align:left;"> Accidental fall </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 5473440 </td>
+   <td style="text-align:right;"> 48.8 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 1912002 </td>
+   <td style="text-align:left;"> Fall </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 1165640 </td>
+   <td style="text-align:right;"> 10.4 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 33036003 </td>
+   <td style="text-align:left;"> Fall on same level </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 74300 </td>
+   <td style="text-align:right;"> 0.7 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 20902002 </td>
+   <td style="text-align:left;"> Fall from bed </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 70680 </td>
+   <td style="text-align:right;"> 0.6 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 414190009 </td>
+   <td style="text-align:left;"> Fall on stairs (finding) </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 61620 </td>
+   <td style="text-align:right;"> 0.5 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217156008 </td>
+   <td style="text-align:left;"> Fall on same level from tripping </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 52030 </td>
+   <td style="text-align:right;"> 0.5 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217083007 </td>
+   <td style="text-align:left;"> Fall on or from stairs or steps </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 46610 </td>
+   <td style="text-align:right;"> 0.4 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 225054009 </td>
+   <td style="text-align:left;"> Fell onto outstretched hand </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 45090 </td>
+   <td style="text-align:right;"> 0.4 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217090002 </td>
+   <td style="text-align:left;"> Fall from stairs </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 28300 </td>
+   <td style="text-align:right;"> 0.3 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 40104005 </td>
+   <td style="text-align:left;"> Fall in home </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 27100 </td>
+   <td style="text-align:right;"> 0.2 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217088003 </td>
+   <td style="text-align:left;"> Fall on or from stairs </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 25030 </td>
+   <td style="text-align:right;"> 0.2 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217155007 </td>
+   <td style="text-align:left;"> Fall on same level from slipping </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 18740 </td>
+   <td style="text-align:right;"> 0.2 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 83468000 </td>
+   <td style="text-align:left;"> Fall from chair </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 16550 </td>
+   <td style="text-align:right;"> 0.1 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217093000 </td>
+   <td style="text-align:left;"> Fall on steps </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 5520 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217157004 </td>
+   <td style="text-align:left;"> Fall on same level from stumbling </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 5210 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217092005 </td>
+   <td style="text-align:left;"> Fall on or from steps </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 5110 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 17886000 </td>
+   <td style="text-align:left;"> Fall from wheelchair </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 4760 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242387001 </td>
+   <td style="text-align:left;"> Fall due to slipping on ice or snow </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 4480 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217094006 </td>
+   <td style="text-align:left;"> Fall from steps </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 3890 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242396001 </td>
+   <td style="text-align:left;"> Fall due to uneven surface indoors </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 2840 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242392004 </td>
+   <td style="text-align:left;"> Fall in bath or shower </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 2180 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242419006 </td>
+   <td style="text-align:left;"> Fall from toilet seat </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 1080 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 274918000 </td>
+   <td style="text-align:left;"> Fall on same level due to nature of surface </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 1000 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242398000 </td>
+   <td style="text-align:left;"> Fall due to loss of equilibrium </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 990 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217173005 </td>
+   <td style="text-align:left;"> Fall from bump against object </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 720 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242389003 </td>
+   <td style="text-align:left;"> Fall due to wet surface </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 490 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242414001 </td>
+   <td style="text-align:left;"> Fall from stool </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 430 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242393009 </td>
+   <td style="text-align:left;"> Fall due to defective pavement </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 380 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242399008 </td>
+   <td style="text-align:left;"> Fall due to failure of support </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 370 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217150002 </td>
+   <td style="text-align:left;"> Fall from stationary vehicle </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 350 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217084001 </td>
+   <td style="text-align:left;"> Fall on or from escalator </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 300 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242395002 </td>
+   <td style="text-align:left;"> Fall due to trip on loose carpet </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 250 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217086004 </td>
+   <td style="text-align:left;"> Fall from escalator </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 210 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 269699007 </td>
+   <td style="text-align:left;"> Fall on same level from impact against object </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 200 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217158009 </td>
+   <td style="text-align:left;"> Fall on moving sidewalk </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 130 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242394003 </td>
+   <td style="text-align:left;"> Fall due to accidental trip by another person </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 110 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242405006 </td>
+   <td style="text-align:left;"> Fall due to impact against pram </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 110 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 274919008 </td>
+   <td style="text-align:left;"> Fall on same level due to impact against another person </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 110 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217126004 </td>
+   <td style="text-align:left;"> Accidental fall into storm drain </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 90 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242401002 </td>
+   <td style="text-align:left;"> Fall due to leaning on insecure furniture </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 80 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242402009 </td>
+   <td style="text-align:left;"> Fall on same level due to accidental impact with another person </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 70 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 217130001 </td>
+   <td style="text-align:left;"> Fall into dock </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 50 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242390007 </td>
+   <td style="text-align:left;"> Fall due to polished surface </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 50 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242391006 </td>
+   <td style="text-align:left;"> Fall due to discarded object </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 30 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242400001 </td>
+   <td style="text-align:left;"> Fall due to failure of rail </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 30 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242404005 </td>
+   <td style="text-align:left;"> Fall due to impact against pedestrian conveyance </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242407003 </td>
+   <td style="text-align:left;"> Fall due to impact against wheelbarrow </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242417008 </td>
+   <td style="text-align:left;"> Fall from ambulance stretcher </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 20 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> 242406007 </td>
+   <td style="text-align:left;"> Fall due to impact against shopping trolley </td>
+   <td style="text-align:left;"> ✔️ </td>
+   <td style="text-align:left;"> 🌐 </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:left;"> ✅ </td>
+   <td style="text-align:right;"> 10 </td>
+   <td style="text-align:right;"> 0.0 </td>
+  </tr>
+</tbody>
+</table>
+  </body>
+</html>
+</html>
