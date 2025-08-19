@@ -16,13 +16,31 @@ library(tidyverse)
 library(opencodecounts)
 library(markdown)
 library(htmltools)
+library(bit64)
 
-# Load SNOMED International
-SNOMED <- loadSNOMED(here("data", "SnomedCT_InternationalRF2_PRODUCTION_20250701T120000Z"), active_only = FALSE)
+# Load SNOMED International + UK
+SNOMED <- loadSNOMED(c(
+  here("data", "SnomedCT_InternationalRF2_PRODUCTION_20250701T120000Z"),
+  here("data", "SnomedCT_UKClinicalRF2_PRODUCTION_20250604T000001Z")
+), active_only = FALSE)
+
 
 # Extract ICD-10 mapping
-map <- SNOMED$EXTENDEDMAP[moduleId == 449080006 & mapTarget != '',
-                   list(snomed = referencedComponentId, icd10 = mapTarget)]
+ids_icd10 <- as.integer64(c("447562003",           # ICD-10 complex map (INTERNATIONAL EDITION)
+                            "999002271000000101")) # ICD-10 5th Ed complex map (UK EDITION)
+map <- SNOMED$EXTENDEDMAP[
+  active == 1 # Filter to active maps only
+  & refsetId %in% ids_icd10 # Filter to ICD-10 maps only
+  & mapTarget != "", # Remove any without a mapTarget
+  .(refsetId, snomed = referencedComponentId, icd10 = mapTarget,
+    active, mapGroup, mapPriority, mapRule, mapAdvice, mapTarget, mapBlock, mapCategoryId)
+]
+
+#map[snomed == as.integer64("64586002")]
+#map[icd10 == "I63.2"]
+
+#map <- SNOMED$EXTENDEDMAP[moduleId == 449080006 & mapTarget != '',
+#                   list(snomed = referencedComponentId, icd10 = mapTarget)]
 
 # Load SNOMED UK Edition 
 SNOMED_UK <- loadSNOMED(here("data", "SnomedCT_UKClinicalRF2_PRODUCTION_20250604T000001Z"), active_only = FALSE)
@@ -42,24 +60,21 @@ snomed_status_map <- snomed_status_combined %>%
   distinct(snomed, .keep_all = TRUE)
 
 # Load GDB icd-10 mapping document
-gbd_mapping_to_icd_10 <- read_xlsx(here("data", "OpenSafely_ICD_10_mapping_v1.xlsx"), sheet = "icd_10_mapping")
+gbd_mapping_to_icd_10_old <- read_xlsx(here("data", "OpenSafely_ICD_10_mapping_v1.xlsx"), sheet = "icd_10_mapping")
+
+head(gbd_mapping_to_icd_10_old, 20)
+
+gbd_mapping_to_icd_10 <-
+  read_csv(here("data", "full_map_34.csv")) %>%
+  filter(code_system_name == "ICD 10 diagnosis codes") # Filter out any ICD 9 codes.
+
+
+head(gbd_mapping_to_icd_10, 20)
 
 # Get OpenCodeCounts summary of code usage
 snomed_usage_summary <- snomed_usage %>%
   group_by(snomed_code) %>%
   summarise(code_count = sum(usage, na.rm = TRUE), .groups = "drop")
-
-# Free up memory
-#rm(SNOMED, SNOMED_UK, snomed_status, snomed_status_uk, snomed_status_combined)
-#gc() 
-
-# Function to check if a code exists in SNOMED CT international if not assume UK extension code
-
-check_snomed_code <- function(code, SNOMED) {
-  code <- as.character(code)
-  exists <- code %in% SNOMED$DESCRIPTION$conceptId
-  return(exists)
-}
 
 
 map_and_compare_codelists <- function(cause_bundle_name,
@@ -354,8 +369,6 @@ map_and_compare_codelists <- function(cause_bundle_name,
   
   htmltools::save_html(html_report, file = file.path("comparison", report_file))
 }
-
-
 
 results <- map_and_compare_codelists(
   cause_bundle_name = "Multiple sclerosis",
